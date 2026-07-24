@@ -1,0 +1,8 @@
+record_idx,device_id,timestamp_utc,lat_deg,lon_deg,elev_m,speed_mps,heading_deg,accel_long_mps2,note
+0,CB950124,2018-05-06T20:26:28.690Z,41.2827318,-105.5912184,2179.1,7.52,82.4375,-0.6,coreData position
+1,CB950124,2018-05-06T20:26:28.690Z,41.2827436,-105.5911247,2179.1,,,,pathHistory crumb timeOffset=1
+2,CB950124,2018-05-06T20:26:28.690Z,41.282801,-105.5909549,2179.0,,,,pathHistory crumb timeOffset=2.79
+3,CB950124,2018-05-06T20:26:28.690Z,41.2828892,-105.5908561,2178.8,,,,pathHistory crumb timeOffset=4.19
+4,CB950124,2018-05-06T20:26:28.690Z,41.283019,-105.5908138,2178.7,,,,pathHistory crumb timeOffset=5.7
+5,CB950124,2018-05-06T20:26:28.690Z,41.2835509,-105.5908982,2178.0,,,,pathHistory crumb timeOffset=9.69
+6,CB950124,2018-05-06T20:26:28.690Z,41.2844382,-105.5910288,2177.3,,,,pathHistory crumb timeOffset=14.2

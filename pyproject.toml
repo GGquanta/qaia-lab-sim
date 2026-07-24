@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qaia-lab-sim"
+version = "0.1.0"
+description = "QAIA classic simulation lab for traffic, power, and energy combinatorial optimization"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "qaia-lab-sim contributors" }]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.11",
+  "networkx>=3.1",
+  "python-louvain>=0.16",
+  "dwave-neal>=0.6",
+  "pulp>=2.7",
+  "pyyaml>=6.0",
+  "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+simcim = [
+  "torch>=2.0",
+]
+dev = [
+  "pytest>=7.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+qaia_lab_sim = ["py.typed"]

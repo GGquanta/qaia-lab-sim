@@ -1,0 +1,13 @@
+{
+  "name": "micro_uc_rts_scaled",
+  "description": "4-unit x 8-period unit commitment scaled in the spirit of public RTS-style test systems",
+  "seed": 42,
+  "n_periods": 8,
+  "load": [78.2, 85.1, 92.4, 88.0, 95.6, 90.3, 82.7, 76.5],
+  "renewable": [18.4, 22.1, 30.5, 35.2, 28.8, 24.0, 20.3, 16.7],
+  "unit_pmax": [50.0, 40.0, 35.0, 30.0],
+  "unit_cost_on": [120.0, 100.0, 90.0, 80.0],
+  "unit_cost_mw": [2.5, 2.8, 3.0, 3.2],
+  "lambda_balance": 10.0,
+  "provenance": "Synthetic curves generated for reproducible lab experiments; not from proprietary SCADA."
+}

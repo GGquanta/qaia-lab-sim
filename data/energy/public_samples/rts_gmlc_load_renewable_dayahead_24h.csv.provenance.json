@@ -1,0 +1,21 @@
+{
+  "dataset_key": "rts-gmlc-load-renewable-dayahead-24h",
+  "scenario": "energy",
+  "source_name": "RTS-GMLC day-ahead Load / WIND / PV timeseries (first 24 periods of 2020-01-01)",
+  "source_urls": [
+    "https://raw.githubusercontent.com/GridMod/RTS-GMLC/master/RTS_Data/timeseries_data_files/Load/DAY_AHEAD_regional_Load.csv",
+    "https://raw.githubusercontent.com/GridMod/RTS-GMLC/master/RTS_Data/timeseries_data_files/WIND/DAY_AHEAD_wind.csv",
+    "https://raw.githubusercontent.com/GridMod/RTS-GMLC/master/RTS_Data/timeseries_data_files/PV/DAY_AHEAD_pv.csv"
+  ],
+  "portal": "https://github.com/GridMod/RTS-GMLC",
+  "license_notes": "NREL/DOE RTS-GMLC data-use disclaimer: free to use/copy/distribute with notice retained; credit DOE/NREL/ALLIANCE in publications.",
+  "transform": "Sum regional load columns; sum wind plant columns; sum PV plant columns for periods 1–24 on 2020-01-01.",
+  "related_full_corpus": [
+    "https://nsrdb.nrel.gov/",
+    "https://www.nrel.gov/grid/wind-toolkit.html",
+    "https://data.open-power-system-data.org/time_series/"
+  ],
+  "file": "data/energy/public_samples/rts_gmlc_load_renewable_dayahead_24h.csv",
+  "sha256": "169960365923637ea105b9402d3e2c755af684080eed5530d66274e163eb62da",
+  "bytes": 1183
+}

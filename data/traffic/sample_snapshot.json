@@ -1,0 +1,15 @@
+{
+  "name": "synthetic_convoy_snapshot",
+  "seed": 42,
+  "n_vehicles": 12,
+  "convoy_ids": [0, 1, 2, 3, 4],
+  "note": "Compact sample head for documentation. Full experiments generate snapshots in-memory via generate_traffic_snapshot().",
+  "vehicles_head": [
+    {"id": 0, "x": 100.0, "y": 200.0, "speed": 12.1, "heading": 45.2},
+    {"id": 1, "x": 108.0, "y": 201.0, "speed": 11.9, "heading": 44.8},
+    {"id": 2, "x": 116.0, "y": 199.5, "speed": 12.0, "heading": 45.5},
+    {"id": 3, "x": 124.0, "y": 200.8, "speed": 12.2, "heading": 44.1},
+    {"id": 4, "x": 132.0, "y": 198.9, "speed": 11.8, "heading": 46.0},
+    {"id": 5, "x": 310.0, "y": 80.0, "speed": 9.4, "heading": 190.0}
+  ]
+}

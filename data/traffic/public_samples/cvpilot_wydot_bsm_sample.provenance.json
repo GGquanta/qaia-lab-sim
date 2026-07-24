@@ -1,0 +1,16 @@
+{
+  "dataset_key": "cvpilot-wydot-bsm-sample",
+  "scenario": "traffic",
+  "source_name": "ITS DataHub Connected Vehicle Pilot Sandbox — WYDOT filtered BSM sample",
+  "source_url": "https://raw.githubusercontent.com/usdot-its-jpo-data-portal/sandbox/master/sample/wydot-filtered-bsm-schemaVersion6.json",
+  "portal": "https://github.com/usdot-its-jpo-data-portal/sandbox",
+  "license_notes": "Public sample published by U.S. DOT ITS JPO Data Portal; respect portal terms for bulk CV Pilot data.",
+  "transform": "Vendored single-record JSON unchanged; CSV head derived from payload.coreData + pathHistory crumbs.",
+  "related_full_corpus": [
+    "https://data.transportation.gov/ (search Safety Pilot Model Deployment / Connected Vehicle Pilot)",
+    "https://catalog.data.gov/dataset/safety-pilot-model-deployment-data"
+  ],
+  "file": "data/traffic/public_samples/cvpilot_wydot_bsm_sample.json",
+  "sha256": "019cd5f1a2e03b1069ac748673e0e8284480af8effedfaeb980ef3a9149df457",
+  "bytes": 3944
+}

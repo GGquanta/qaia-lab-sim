@@ -1,0 +1,12 @@
+{
+  "dataset_key": "rts-gmlc-gen-sample-head",
+  "scenario": "power",
+  "source_name": "RTS-GMLC SourceData/gen.csv (head subset)",
+  "source_url": "https://raw.githubusercontent.com/GridMod/RTS-GMLC/master/RTS_Data/SourceData/gen.csv",
+  "portal": "https://github.com/GridMod/RTS-GMLC",
+  "license_notes": "NREL/DOE RTS-GMLC data-use disclaimer: free to use/copy/distribute with notice retained; credit DOE/NREL/ALLIANCE in publications.",
+  "transform": "First 8 conventional units; selected columns only (GEN UID, Bus ID, Unit Type, Fuel, PMax/PMin, min up/down, ramp, start cost, fuel price).",
+  "file": "data/power/public_samples/rts_gmlc_gen_sample_head.csv",
+  "sha256": "d596011395e0dc57fe60cd3503c67a58e4e3d8e34e4efe65346c41fdebd198c8",
+  "bytes": 505
+}

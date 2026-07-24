@@ -1,0 +1,10 @@
+{
+  "dataset_key": "cvpilot-wydot-bsm-sample-head",
+  "scenario": "traffic",
+  "derived_from": "cvpilot_wydot_bsm_sample.json",
+  "source_url": "https://raw.githubusercontent.com/usdot-its-jpo-data-portal/sandbox/master/sample/wydot-filtered-bsm-schemaVersion6.json",
+  "transform": "Flattened kinematics from payload.coreData + pathHistory crumbs (lat/lon offsets applied).",
+  "file": "data/traffic/public_samples/cvpilot_wydot_bsm_sample_head.csv",
+  "sha256": "3185ddd2a03670c202a5ad5f15acd530f074f8ba290ed70060eb34bc73be90af",
+  "bytes": 830
+}

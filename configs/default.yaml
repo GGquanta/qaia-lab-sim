@@ -1,0 +1,36 @@
+# Default experiment configuration. Solver backends are swappable;
+# recommended research path is SimCIM when the optional stack is installed.
+
+traffic:
+  n_snapshots: 5
+  n_vehicles: 40
+  convoy_size: 5
+  lambda_penalty: 2.0
+  sim_threshold: 0.35
+  seed: 42
+  solvers: ["neal", "numpy_cim"]
+
+power:
+  scenario_path: data/power/scenario_default.json
+  lambda_balance: 10.0
+  solvers: ["neal", "numpy_cim"]
+
+energy:
+  scenario_path: data/energy/scenario_default.json
+  lambda_balance: 12.0
+  uncertainty_scale: 0.15
+  solvers: ["neal", "numpy_cim"]
+
+solvers:
+  # Documented recommended path (optional dependency):
+  # solvers: ["simcim", "neal", "numpy_cim"]
+  simcim:
+    n_iter: 1000
+    batch_size: 8
+    backend: gpu-float32
+  neal:
+    num_reads: 50
+    num_sweeps: 500
+  numpy_cim:
+    n_iter: 400
+    batch_size: 4
